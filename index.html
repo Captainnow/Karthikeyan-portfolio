@@ -1,643 +1,715 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>V Karthikeyan · Project Manager, Technology · Rapha MedTech</title>
-  <meta name="description" content="V Karthikeyan leads technology at Rapha MedTech. Biomedical engineer and data scientist, national winner of Boeing Build 4.0, and co-author of a paper accepted in the IEEE Sensors Journal." />
-  <meta property="og:title" content="V Karthikeyan · Project Manager, Technology" />
-  <meta property="og:description" content="Engineering the systems behind better clinical decisions: healthcare AI, medical devices, and the teams that ship them." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="img/portrait.webp" />
-  <meta name="theme-color" content="#17100C" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%234B3324'/%3E%3Crect x='7' y='7' width='4' height='18' rx='2' fill='%23E1C68E'/%3E%3Crect x='14' y='7' width='4' height='18' rx='2' fill='%23C8661F'/%3E%3Crect x='21' y='7' width='4' height='18' rx='2' fill='%23B8957A'/%3E%3C/svg%3E" />
-  <link rel="preload" href="fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="css/style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V Karthikeyan portfolio</title>
+<meta name="claude:search" content="A dark, cinematic personal portfolio website for a biomedical engineer working in data science, healthcare AI and full-stack development. Scrolling plays two films frame by frame, then project cards with screenshots slide sideways with 3D tilt and a light sweep, followed by company programmes, an experience timeline, research papers, a rotating crimson cube inside an orbit of tools, and a contact form. Black and crimson palette, like a film title sequence or an award-site portfolio.">
+<meta name="description" content="V Karthikeyan, Project Manager, Technology at Rapha MedTech. Biomedical engineer and data scientist, national winner of Boeing Build 4.0.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="f1/001.webp">
+<style>
+/* VOICE  occasion: a film title sequence for one person, hushed and exact
+   IDEA   the studio set from the films: black stage, one crimson cube, warm key light on a face
+   PICTURE the two films scrubbed by scroll, then each project as its own one-ink artwork
+   COLOUR stage black #060708, crimson cube #c42a22, ivory key light #f1e9de, warm skin amber only as glow
+   TYPE   Archivo at width 62 for display, Archivo at width 100 for text
+   LAYOUT laptop: name and captions in a clear left column, film framed on the right; phone: text on top, film below */
+:root{color-scheme:dark;--bg:#060708;--bg2:#0d0e10;--ink:#f1e9de;--mute:#b4aca2;--line:rgba(241,233,222,.14);--red:#c42a22;--red-deep:#9e1f19;--red-ink:#e5544a;--glow:#d79a63;--ease:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Archivo",system-ui,sans-serif;font-variation-settings:"wdth" 100;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.02;letter-spacing:-.02em;text-wrap:balance;font-weight:800;font-stretch:62%}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+::selection{background:var(--red);color:#fff}
+:focus-visible{outline:2px solid var(--red-ink);outline-offset:3px;border-radius:4px}
+.band{padding-block:clamp(72px,10vw,160px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:16px;transition:background .25s,border-color .25s,transform .25s var(--ease)}
+.btn:hover{border-color:var(--ink);transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn svg{width:18px;height:18px;flex:none}
+html::-webkit-scrollbar{width:10px}html::-webkit-scrollbar-thumb{background:#2a2b2e;border-radius:10px}html{scrollbar-color:#2a2b2e var(--bg)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Pictogram sprite -->
-  <svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></symbol>
-    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v14M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></symbol>
-    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V6M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></symbol>
-    <symbol id="i-person" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 21v-3.5A4.5 4.5 0 0 1 9.5 13h5a4.5 4.5 0 0 1 4.5 4.5V21"/></g></symbol>
-    <symbol id="i-door" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M6 21V3h12v18M3 21h18"/><circle cx="14.5" cy="12" r="1" fill="currentColor" stroke="none"/></g></symbol>
-    <symbol id="i-wing" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V9l9-5 9 5v12M3 21h18"/><path d="M12 10v6M9 13h6"/></g></symbol>
-    <symbol id="i-records" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h6l2 2h8v12H4z"/><path d="M8 13h8M8 16.5h5"/></g></symbol>
-    <symbol id="i-flask" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></g></symbol>
-    <symbol id="i-cabinet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18"/><path d="M4 9h16M4 15h16M10 6h4M10 12h4M10 18h4"/></g></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><circle cx="12" cy="7.5" r="1.2" fill="currentColor" stroke="none"/></g></symbol>
-    <symbol id="i-routes" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3v8a4 4 0 0 0 4 4h12M12 3v4a4 4 0 0 0 4 4h5M19 3v1"/></g></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14"/><path d="M3 6l9 7 9-7"/></g></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 3h3l1.5 4.5-2.2 1.4a11 11 0 0 0 5.8 5.8l1.4-2.2L21 14v3a2 2 0 0 1-2 2A16 16 0 0 1 5 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
-    <symbol id="i-linkedin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18"/><path d="M8 10.5V17M8 7.2v.1M12 17v-6.5M12 13.2c0-1.6 1-2.7 2.4-2.7S16.5 11.4 16.5 13v4"/></g></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5M13.5 4.5l-3 15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
-    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></symbol>
-  </svg>
+<style>
+#loader{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:opacity .6s var(--ease),visibility .6s}
+#loader.done{opacity:0;visibility:hidden}
+.ld{display:grid;justify-items:center;gap:18px}
+.ld-cube{width:44px;height:44px;background:var(--red);animation:spin 1.6s var(--ease) infinite}
+@keyframes spin{50%{transform:rotate(90deg) scale(.8)}100%{transform:rotate(180deg)}}
+.ld-n{font-weight:800;font-stretch:62%;font-size:15px;letter-spacing:.04em;color:var(--mute);font-variant-numeric:tabular-nums}
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:24px;padding:14px max(5vw,16px);background:linear-gradient(var(--bg),rgba(6,7,8,0));}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:15px;margin-right:auto}
+.brand i{width:14px;height:14px;background:var(--red);display:block;transform:rotate(45deg)}
+.nav nav{display:flex;gap:4px}
+.nav nav a{font-size:15px;text-decoration:none;padding:10px 12px;border-radius:999px;color:var(--mute);transition:color .2s,background .2s}
+.nav nav a:hover{color:var(--ink);background:rgba(241,233,222,.08)}
+.soc{display:flex;gap:6px}
+.soc a{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);transition:border-color .2s,background .2s}
+.soc a:hover{border-color:var(--ink);background:rgba(241,233,222,.06)}
+.soc svg{width:18px;height:18px}
+.bar{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--red);transform-origin:0 50%;transform:scaleX(0);z-index:51}
+@media(max-width:1180px){.nav nav a:not(.keep){display:none}}@media(max-width:560px){.brand span{display:none}.nav{gap:6px}.nav nav a{padding:10px 8px}}
+</style>
+<div id="loader" role="status" aria-live="polite"><div class="ld"><div class="ld-cube"></div><div class="ld-n"><span id="ldn">0</span>%</div></div></div>
+<div class="bar" id="bar"></div>
+<header class="nav">
+  <a class="brand" href="#top"><i></i><span>V Karthikeyan</span></a>
+  <nav aria-label="Sections"><a href="#about">About</a><a class="keep" href="#projects">Projects</a><a href="#rapha">Rapha MedTech</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#toolkit">Toolkit</a><a class="keep" href="#contact">Contact</a></nav>
+  <div class="soc">
+    <a href="https://www.linkedin.com/in/vkarthikeyan-raphamedtech" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.94c0-1.18-.02-2.7-1.64-2.7-1.65 0-1.9 1.28-1.9 2.61V21h-4z"/></svg></a>
+    <a href="https://github.com/Captainnow" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+  </div>
+</header>
 
-  <!-- Floor lines: drawn by js/main.js -->
-  <svg class="routes" id="routes" aria-hidden="true" focusable="false"></svg>
+<main id="top">
 
-  <header class="signbar" id="signbar">
-    <div class="signbar__inner wrap">
-      <a href="#top" class="signbar__name">V Karthikeyan</a>
-      <button class="signbar__menu" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
-      <nav class="signbar__nav" id="siteNav" aria-label="Sections">
-        <ul>
-          <li><a href="#about"><span class="chip chip--mocha" aria-hidden="true"></span>About</a></li>
-          <li><a href="#projects"><span class="chip chip--gold" aria-hidden="true"></span>Projects</a></li>
-          <li><a href="#rapha"><span class="chip chip--amber" aria-hidden="true"></span>Rapha MedTech</a></li>
-          <li><a href="#experience"><span class="chip chip--mocha" aria-hidden="true"></span>Experience</a></li>
-          <li><a href="#research"><span class="chip chip--amber" aria-hidden="true"></span>Research</a></li>
-          <li><a href="#toolkit"><span class="chip chip--gold" aria-hidden="true"></span>Toolkit</a></li>
-          <li><a href="#contact" class="signbar__contact">Contact</a></li>
-        </ul>
-      </nav>
+<style>
+.pin{position:relative}
+.stick{position:sticky;top:0;height:100svh;overflow:hidden}
+#intro{height:330vh}
+#intro .stick{background:radial-gradient(45% 60% at 74% 52%,rgba(215,154,99,.14),transparent 70%),var(--bg)}
+.hero{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,11fr) minmax(0,9fr);gap:clamp(24px,4vw,72px);padding:84px max(5vw,16px) clamp(20px,4vh,44px)}
+.copy{display:flex;flex-direction:column;justify-content:center;min-height:0;max-width:600px;z-index:2}
+.copy h1{font-size:clamp(44px,5.4vw,88px);margin-bottom:14px;white-space:nowrap}
+.copy .role{color:var(--mute);font-size:clamp(17px,1.4vw,20px);max-width:36ch}
+.caps{display:grid;margin:clamp(22px,5vh,52px) 0 14px;font-weight:800;font-stretch:62%;font-size:clamp(30px,3.1vw,50px);line-height:1.04;letter-spacing:-.015em}
+.caps p{grid-area:1/1;margin:0;opacity:0;will-change:transform,opacity;text-wrap:balance}
+.caps p:first-child{opacity:1}
+.ticks{display:flex;gap:6px;margin-bottom:clamp(22px,5vh,48px)}
+.ticks i{height:3px;width:40px;border-radius:3px;background:rgba(241,233,222,.18);overflow:hidden;position:relative}
+.ticks i b{position:absolute;inset:0;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:15px;color:var(--mute);margin-top:22px}
+.meta b{color:var(--ink);font-weight:600;margin-right:6px}
+.hint{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--mute)}
+.hint .ring{width:40px;height:40px}
+.hint .ring circle{fill:none;stroke-width:2}
+.hint .num{font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600}
+.stage{position:relative;min-height:0;display:grid;place-items:center;perspective:1400px;z-index:3;pointer-events:none}
+.panel{position:relative;height:min(100%,760px);max-width:100%;aspect-ratio:360/552;border-radius:18px;overflow:hidden;background:#111;box-shadow:0 40px 80px -30px rgba(0,0,0,.9),0 0 0 1px rgba(241,233,222,.1);will-change:transform;transform-style:preserve-3d}
+.panel canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.panel .tint{position:absolute;inset:0;background:var(--red);opacity:0}
+.panel .sheen{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.12) 48%,transparent 62%);mix-blend-mode:screen}
+@media(max-width:900px){
+  .hero{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:16px;padding-top:74px}
+  .copy{justify-content:flex-start}
+  .copy h1{font-size:clamp(36px,10vw,52px);margin-bottom:6px}
+  .copy .role{font-size:15.5px}
+  .caps{font-size:clamp(24px,6.6vw,32px);margin:14px 0 10px}
+  .ticks{margin-bottom:0}
+  .row,.meta{display:none}
+  .panel{height:100%}
+}
+</style>
+<section id="intro" class="pin" aria-label="Introduction">
+  <div class="stick">
+    <div class="hero">
+      <div class="copy" id="copy">
+        <h1>V Karthikeyan</h1>
+        <p class="role">Project Manager, Technology at Rapha MedTech. Engineering the systems behind better clinical decisions.</p>
+        <div class="caps" id="caps" aria-label="What I believe"><p>Every clinical decision starts with a question.</p><p>I build the data, models and devices that answer it.</p><p>Technology only matters when it reaches the patient.</p><p>So let's build what helps people heal.</p></div>
+        <div class="ticks" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+        <div class="row">
+          <a class="btn solid" href="mailto:karthikeyan6912@gmail.com">Start a conversation</a>
+          <div class="hint"><svg class="ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" stroke="rgba(241,233,222,.18)"/><circle id="ringP" cx="20" cy="20" r="17" stroke="#c42a22" stroke-dasharray="106.8" stroke-dashoffset="106.8" transform="rotate(-90 20 20)"/></svg><span>Scroll to play <span class="num" id="pnum">0%</span></span></div>
+        </div>
+        <div class="meta"><span><b>National winner</b>Boeing Build 4.0</span><span><b>Accepted paper</b>IEEE Sensors Journal</span></div>
+      </div>
+      <div class="stage" id="stage"><div class="panel" id="panel"><canvas id="c1" aria-label="Film of Karthikeyan speaking to camera, played by scrolling" role="img"></canvas><div class="sheen"></div><div class="tint" id="tint"></div></div></div>
     </div>
-  </header>
+  </div>
+</section>
 
-  <main id="main">
-
-    <!-- ENTRANCE -->
-    <section class="hero" id="top">
-      <div class="wrap hero__inner">
-        <div class="hero__badge-slot" id="heroBadgeSlot">
-          <figure class="badge" id="badge">
-            <span class="badge__strap" aria-hidden="true"></span>
-            <div class="badge__card">
-              <div class="badge__clip" aria-hidden="true"></div>
-              <div class="badge__org">Rapha MedTech</div>
-              <img src="img/portrait.webp" width="640" height="800" alt="V Karthikeyan smiling, arms crossed, in a white shirt in warm evening light" class="badge__photo" fetchpriority="high" />
-              <figcaption class="badge__id">
-                <span class="badge__name">V Karthikeyan</span>
-                <span class="badge__role">Project Manager, Technology</span>
-              </figcaption>
-              <div class="badge__routes" aria-hidden="true"><span></span><span></span><span></span></div>
-            </div>
-          </figure>
-        </div>
-
-        <h1 class="hero__title">Engineering the systems behind better clinical decisions.</h1>
-        <p class="hero__role"><strong>V Karthikeyan</strong>, Project Manager, Technology at Rapha MedTech. Biomedical engineer and data scientist, national winner of Boeing Build&nbsp;<span class="num">4.0</span>, and co-author of a paper accepted in the <em>IEEE Sensors Journal</em>.</p>
-        <div class="hero__actions">
-          <a class="btn btn--solid" href="mailto:karthikeyan6912@gmail.com">Start a conversation <svg class="ico"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn--plain" href="#about">Follow the lines <svg class="ico"><use href="#i-arrow-down"/></svg></a>
-        </div>
-
-        <nav class="directory" aria-labelledby="dirTitle">
-          <div class="directory__head">
-            <h2 class="directory__title" id="dirTitle">Directory</h2>
-            <a class="directory__news" href="#research"><span class="news-dot" aria-hidden="true"></span><span>Newly accepted: <em>IEEE Sensors Journal</em></span> <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </div>
-          <div class="directory__row" data-line-start="gold">
-            <span class="directory__terminus" aria-hidden="true"></span>
-            <h3 class="directory__route">Data &amp; AI</h3>
-            <ul class="directory__dest">
-              <li><a href="#p-cortex" data-panel="0">Cortex Intel</a></li>
-              <li><a href="#p-melascope" data-panel="1">MelascopeDx</a></li>
-              <li><a href="#p-retinopathy" data-panel="2">Retinopathy AI</a></li>
-              <li><a href="#p-daikibo" data-panel="3">Daikibo telemetry</a></li>
-              <li><a href="#p-layoffs" data-panel="4">Layoffs dashboard</a></li>
-            </ul>
-          </div>
-          <div class="directory__row" data-line-start="amber">
-            <span class="directory__terminus" aria-hidden="true"></span>
-            <h3 class="directory__route">Biomedical &amp; devices</h3>
-            <ul class="directory__dest">
-              <li><a href="#rapha-myoflex">Myoflex bionic arm</a></li>
-              <li><a href="#rapha-rehab">Rehab platform</a></li>
-              <li><a href="#research">ACL sensor paper</a></li>
-              <li><a href="#p-voicebox" data-panel="5">Voice box</a></li>
-            </ul>
-          </div>
-          <div class="directory__row" data-line-start="mocha">
-            <span class="directory__terminus" aria-hidden="true"></span>
-            <h3 class="directory__route">Leadership &amp; delivery</h3>
-            <ul class="directory__dest">
-              <li><a href="#rapha">Rapha MedTech</a></li>
-              <li><a href="#experience">Experience</a></li>
-              <li><a href="#about">Boeing Build 4.0</a></li>
-            </ul>
-          </div>
-        </nav>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="chapter field field--deep about" id="about" aria-labelledby="h-about">
-      <div class="wrap">
-        <h2 class="sign" id="h-about" data-route="mocha"><span class="sign__dot" aria-hidden="true"></span><svg class="sign__ico" aria-hidden="true"><use href="#i-person"/></svg>About</h2>
-        <div class="about__grid">
-          <div class="about__text">
-            <p class="lede">I work where clinical need, data and hardware meet, and I lead the people who turn that overlap into working products.</p>
-            <p>Trained as a biomedical engineer with a specialisation in data science at Karunya Institute of Technology and Sciences, I begin every project with the decision a clinician, operator or executive has to make. Then I design backwards: the data that informs it, the models that interpret it, and the devices and interfaces that put it in front of the right person.</p>
-            <p>At Rapha MedTech that discipline runs through everything I oversee, from the Myoflex bionic arm to the systems that verify and monitor physiotherapists.</p>
-            <dl class="facts">
-              <div><dt>Now</dt><dd>Project Manager, Technology, Rapha MedTech, founding core team</dd></div>
-              <div><dt>Published</dt><dd>Co-author, <em>IEEE Sensors Journal</em>: flexible capacitive sensing for ACL monitoring (accepted)</dd></div>
-              <div><dt>Recognition</dt><dd>National winner, Boeing Build <span class="num">4.0</span>. <span class="num">₹10</span> Lakhs awarded, as Tech &amp; Analytics Lead for an AI prosthetic and rehabilitation ecosystem</dd></div>
-              <div><dt>Education</dt><dd>B.Tech Biomedical Engineering, Data Science specialisation, Karunya Institute</dd></div>
-              <div><dt>Credentials</dt><dd><span class="num">8</span> professional certifications in analytics and technology, including Cisco Python Essentials <span class="num">1</span> and <span class="num">2</span></dd></div>
-              <div><dt>Based in</dt><dd>The Nilgiris, Tamil Nadu, India</dd></div>
-            </dl>
-          </div>
-          <div class="about__badge-slot" id="aboutBadgeSlot"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- THE THREE LINES -->
-    <section class="chapter lines" id="lines" aria-labelledby="h-lines">
-      <div class="wrap">
-        <h2 class="lines__title" id="h-lines">Three disciplines. One practice.</h2>
-
-        <div class="band band--gold" data-band="gold">
-          <div class="band__paint" aria-hidden="true"></div>
-          <h3 class="band__name">Data &amp; AI</h3>
-          <div class="band__items">
-            <div class="cap">
-              <h4>Analytics and business intelligence</h4>
-              <p>Executive dashboards in Tableau, Power BI and Excel that put the right KPIs in front of decision makers, backed by forecasting and rigorous exploratory analysis.</p>
-            </div>
-            <div class="cap">
-              <h4>Applied machine learning</h4>
-              <p>Production-minded pipelines in PyTorch, TensorFlow and scikit-learn, from CNNs and Vision Transformers to LLM copilots, with the hard parts handled: class imbalance, validation and deployment.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="band band--amber" data-band="amber">
-          <div class="band__paint" aria-hidden="true"></div>
-          <h3 class="band__name">Biomedical &amp; devices</h3>
-          <div class="band__items">
-            <div class="cap">
-              <h4>Medical imaging</h4>
-              <p>Retinal disease grading and skin lesion classification, plus real-time posture analytics for rehabilitation.</p>
-            </div>
-            <div class="cap">
-              <h4>Wearables and assistive technology</h4>
-              <p>Bionic prosthetics, flexible sensors and remote patient monitoring that turn physiological signals into information a clinician can act on.</p>
-            </div>
-            <div class="cap">
-              <h4>Embedded systems</h4>
-              <p>ESP32 builds and multi-sensor arrays with clean data paths from the device to the analytics layer.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="band band--mocha" data-band="mocha">
-          <div class="band__paint" aria-hidden="true"></div>
-          <h3 class="band__name">Leadership &amp; delivery</h3>
-          <div class="band__items">
-            <div class="cap">
-              <h4>Cross-functional product leadership</h4>
-              <p>One team out of electronics, mechanical, software and clinical specialists: setting the roadmap, allocating resources, reporting to stakeholders, and keeping every discipline pointed at the same outcome.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS: invisible carousel #1 -->
-    <section class="projects" id="projects" aria-labelledby="h-projects">
-      <div class="wrap">
-        <h2 class="sign" id="h-projects" data-route="gold"><span class="sign__dot" aria-hidden="true"></span><svg class="sign__ico" aria-hidden="true"><use href="#i-door"/></svg>Projects</h2>
-        <p class="chapter__intro">Selected work, most with its source on GitHub. <span class="hint-pin">Keep scrolling and the rooms come to you.</span><span class="hint-swipe">Swipe sideways to walk through them.</span></p>
-      </div>
-
-      <div class="walk" id="walk">
-        <div class="walk__stage">
-          <div class="walk__viewport" id="walkViewport">
-            <ol class="walk__track" id="walkTrack">
-
-              <li class="room" id="p-cortex">
-                <article class="room__inner" aria-labelledby="t-cortex">
-                  <header class="plate">
-                    <span class="plate__routes"><span class="chip chip--gold" title="Data &amp; AI"></span></span>
-                    <h3 class="plate__title" id="t-cortex">Cortex Intel</h3>
-                    <span class="plate__sub">Healthcare intelligence platform</span>
-                  </header>
-                  <div class="room__body">
-                    <div class="room__shot"><img src="img/cortex-intel.webp" width="577" height="395" alt="Cortex Intel dashboard with patient risk metrics and live FDA recall alerts" loading="lazy" /></div>
-                    <div class="room__text">
-                      <p class="room__lead">A clinical intelligence platform, built entirely on free public data and free-tier models, that tracks live FDA device recalls and predicts patient risk.</p>
-                      <ul class="room__list">
-                        <li><strong>Live regulatory data:</strong> openFDA recalls and enforcement actions, benchmarked against WHO global health indicators.</li>
-                        <li><strong>Risk prediction:</strong> heart disease and diabetes models trained on <span class="num">6,581</span> patient records from UCI and Kaggle.</li>
-                        <li><strong>Cortex Copilot:</strong> plain-language clinical insight from Gemini <span class="num">2.5</span>, Groq and local Ollama models.</li>
-                      </ul>
-                      <ul class="tags"><li>FastAPI</li><li>scikit-learn</li><li>LLM copilot</li></ul>
-                      <p class="room__links">
-                        <a href="https://cortex-intel-healthcare-intelligenc.vercel.app/" target="_blank" rel="noopener">Live platform <svg class="ico" aria-hidden="true"><use href="#i-external"/></svg></a>
-                        <a href="https://github.com/Captainnow/Cortex-Intel-Healthcare-Intelligence" target="_blank" rel="noopener">Source <svg class="ico" aria-hidden="true"><use href="#i-external"/></svg></a>
-                      </p>
-                    </div>
-                  </div>
-                </article>
-              </li>
-
-              <li class="room" id="p-melascope">
-                <article class="room__inner" aria-labelledby="t-melascope">
-                  <header class="plate">
-                    <span class="plate__routes"><span class="chip chip--gold" title="Data &amp; AI"></span><span class="chip chip--amber" title="Biomedical"></span></span>
-                    <h3 class="plate__title" id="t-melascope">MelascopeDx</h3>
-                    <span class="plate__sub">AI dermatology screening platform</span>
-                  </header>
-                  <div class="room__body">
-                    <div class="room__shot"><img src="img/melascope.webp" width="1200" height="603" alt="MelascopeDx landing page: AI-powered dermatoscopy for modern research" loading="lazy" /></div>
-                    <div class="room__text">
-                      <p class="room__lead"><strong><span class="num">97%</span> classification accuracy</strong> in supported clinical scenarios.</p>
-                      <ul class="room__list">
-                        <li>A full-stack clinician workspace in React, TypeScript and Python: patient records, image analysis and one-click PDF reports.</li>
-                        <li>MelaBot, an assistant that explains each prediction while holding to strict no-diagnosis safety rules.</li>
-                        <li>Built on my skin lesion classification research, now in its second version.</li>
-                      </ul>
-                      <ul class="tags"><li>Computer vision</li><li>Full-stack</li><li>Healthcare</li></ul>
-                      <p class="room__links">
-                        <a href="https://github.com/Captainnow/Melascope-DX-FULLSTACK-WEB-DEVELOPMENT" target="_blank" rel="noopener">Platform source <svg class="ico" aria-hidden="true"><use href="#i-external"/></svg></a>
-                        <a href="https://github.com/Captainnow/Skin-lesion-classification" target="_blank" rel="noopener">Model research <svg class="ico" aria-hidden="true"><use href="#i-external"/></svg></a>
-                      </p>
-                    </div>
-                  </div>
-                </article>
-              </li>
-
-              <li class="room" id="p-retinopathy">
-                <article class="room__inner" aria-labelledby="t-retinopathy">
-                  <header class="plate">
-                    <span class="plate__routes"><span class="chip chip--gold" title="Data &amp; AI"></span><span class="chip chip--amber" title="Biomedical"></span></span>
-                    <h3 class="plate__title" id="t-retinopathy">Diabetic retinopathy screening</h3>
-                    <span class="plate__sub">Deep learning risk stratification</span>
-                  </header>
-                  <div class="room__body">
-                    <div class="room__shot"><img src="img/dr-screening.webp" width="1200" height="598" alt="Retinal fundus image uploaded for analysis, with a No DR result panel" loading="lazy" /></div>
-                    <div class="room__text">
-                      <p class="room__lead">Grades retinal fundus images across <strong><span class="num">5</span> severity stages</strong>, from no retinopathy to proliferative disease.</p>
-                      <ul class="room__list">
-                        <li>EfficientNetB0 transfer learning alongside a pretrained Vision Transformer, on images unified from EyePACS, APTOS <span class="num">2019</span> and Messidor.</li>
-                        <li>Class-weight balancing, stratified splits, augmentation and early stopping keep results honest on imbalanced clinical data.</li>
-                        <li>Risk scores surfaced in a Streamlit interface for fast triage.</li>
-                      </ul>
-                      <ul class="tags"><li>TensorFlow</li><li>Vision Transformers</li><li>Streamlit</li></ul>
-                      <p class="room__links">
-                        <a href="https://github.com/Captainnow/Diabetic-retinopathy-screening" target="_blank" rel="noopener">Source <svg class="ico" aria-hidden="true"><use href="#i-external"/></svg></a>
-                      </p>
-                    </div>
-                  </div>
-                </article>
-              </li>
-
-              <li class="room" id="p-daikibo">
-                <article class="room__inner" aria-labelledby="t-daikibo">
-                  <header class="plate">
-                    <span class="plate__routes"><span class="chip chip--gold" title="Data &amp; AI"></span></span>
-                    <h3 class="plate__title" id="t-daikibo">Daikibo telemetry</h3>
-                    <span class="plate__sub">Industrial IoT analytics in Tableau</span>
-                  </header>
-                  <div class="room__body">
-                    <div class="room__shot"><img src="img/telemetry.webp" width="1200" height="813" alt="Tableau workbook with factory telemetry bar charts" loading="lazy" /></div>
-                    <div class="room__text">
-                      <p class="room__lead">Machine telemetry from <strong><span class="num">4</span> factory complexes</strong>, distilled into operational KPIs.</p>
-                      <ul class="room__list">
-                        <li>Semi-structured JSON sensor feeds parsed and modelled for business intelligence.</li>
-                        <li>Geographic anomalies in machine thresholds surfaced as predictive maintenance prompts to reduce downtime.</li>
-                      </ul>
-                      <ul class="tags"><li>Tableau</li><li>IoT analytics</li><li>Deloitte simulation</li></ul>
-                      <p class="room__links">
-                        <a href="https://github.com/Captainnow/Deloitte-Job-Simulation-Dashboard" target="_blank" rel="noopener">Source <svg class="ico" aria-hidden="true"><use href="#i-external"/></svg></a>
-                      </p>
-                    </div>
-                  </div>
-                </article>
-              </li>
-
-              <li class="room" id="p-layoffs">
-                <article class="room__inner" aria-labelledby="t-layoffs">
-                  <header class="plate">
-                    <span class="plate__routes"><span class="chip chip--gold" title="Data &amp; AI"></span></span>
-                    <h3 class="plate__title" id="t-layoffs">Global tech layoffs</h3>
-                    <span class="plate__sub">Workforce analytics dashboard</span>
-                  </header>
-                  <div class="room__body">
-                    <div class="room__shot"><img src="img/layoff-dashboard.webp" width="899" height="552" alt="Excel dashboard of global tech layoffs by year, industry and funding stage" loading="lazy" /></div>
-                    <div class="room__text">
-                      <p class="room__lead"><strong><span class="num">1,893</span> companies</strong> and <strong><span class="num">3,86,379</span> people</strong> laid off, brought into a single view.</p>
-                      <ul class="room__list">
-                        <li>KPI, time-series, industry and funding-stage analysis; consumer and retail were hit hardest at over 40K layoffs each.</li>
-                        <li>Shows where losses concentrate, with post-IPO and late-stage companies dominating the totals.</li>
-                      </ul>
-                      <ul class="tags"><li>Excel</li><li>EDA</li><li>Dashboard design</li></ul>
-                      <p class="room__links">
-                        <a href="https://github.com/Captainnow/data-analytics-layoffs-project" target="_blank" rel="noopener">Source <svg class="ico" aria-hidden="true"><use href="#i-external"/></svg></a>
-                      </p>
-                    </div>
-                  </div>
-                </article>
-              </li>
-
-              <li class="room" id="p-voicebox">
-                <article class="room__inner" aria-labelledby="t-voicebox">
-                  <header class="plate">
-                    <span class="plate__routes"><span class="chip chip--amber" title="Biomedical"></span></span>
-                    <h3 class="plate__title" id="t-voicebox">Voice communication box</h3>
-                    <span class="plate__sub">Assistive device</span>
-                  </header>
-                  <div class="room__body">
-                    <div class="room__shot"><img src="img/voice-box.webp" width="546" height="372" alt="System diagram: voice assistant, cloud platform, ESP32 relay and the controlled device" loading="lazy" /></div>
-                    <div class="room__text">
-                      <p class="room__lead">A voice-driven device that helps people with physical disabilities express needs and control their surroundings.</p>
-                      <ul class="room__list">
-                        <li>Hands-free communication through a voice assistant, cloud platform and ESP32 relay control.</li>
-                        <li>Designed around inclusive, practical, everyday use.</li>
-                      </ul>
-                      <ul class="tags"><li>Assistive tech</li><li>Voice UI</li><li>IoT</li></ul>
-                    </div>
-                  </div>
-                </article>
-              </li>
-
-            </ol>
-          </div>
-
-          <div class="rail" aria-label="Project stations">
-            <div class="rail__line" aria-hidden="true"><span class="rail__fill" id="railFill"></span></div>
-            <ol class="rail__stops" id="railStops">
-              <li><button type="button" data-panel="0">Cortex Intel</button></li>
-              <li><button type="button" data-panel="1">MelascopeDx</button></li>
-              <li><button type="button" data-panel="2">Retinopathy</button></li>
-              <li><button type="button" data-panel="3">Daikibo</button></li>
-              <li><button type="button" data-panel="4">Layoffs</button></li>
-              <li><button type="button" data-panel="5">Voice box</button></li>
-            </ol>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- RAPHA MEDTECH WING -->
-    <section class="chapter field field--amber rapha" id="rapha" aria-labelledby="h-rapha">
-      <div class="wrap">
-        <h2 class="sign" id="h-rapha" data-route="amber"><span class="sign__dot" aria-hidden="true"></span><svg class="sign__ico" aria-hidden="true"><use href="#i-wing"/></svg>Rapha MedTech</h2>
-        <p class="chapter__intro">An early-stage healthcare company where I lead technology as part of the founding team. Three programmes I am responsible for.</p>
-        <div class="rapha__grid">
-          <article class="initiative initiative--lead" id="rapha-myoflex">
-            <header class="plate">
-              <span class="plate__routes"><span class="chip chip--amber"></span><span class="chip chip--mocha"></span></span>
-              <h3 class="plate__title">Myoflex bionic arm</h3>
-              <span class="plate__sub">Smart myoelectric prosthetic</span>
-            </header>
-            <p class="lede">A low-cost, intelligent prosthetic limb, developed with electronics, mechanical, software and clinical specialists under one programme.</p>
-            <p class="initiative__win"><span class="num">₹10</span> Lakhs, national winner at Boeing Build <span class="num">4.0</span></p>
-            <ul class="room__list">
-              <li>Signal-processing classifiers that decode muscle movement intent.</li>
-            </ul>
-            <ul class="tags"><li>Bionics</li><li>Signal processing</li><li>R&amp;D leadership</li></ul>
-          </article>
-          <article class="initiative" id="rapha-rehab">
-            <header class="plate">
-              <span class="plate__routes"><span class="chip chip--amber"></span><span class="chip chip--gold"></span></span>
-              <h3 class="plate__title">Rehab platform</h3>
-              <span class="plate__sub">Remote physiotherapy and recovery analytics</span>
-            </header>
-            <p>Virtual rehabilitation in which webcam-based joint tracking lets clinicians review recovery analytics and patient telemetry in real time.</p>
-            <ul class="room__list">
-              <li>Clinical biomechanical targets translated into measurable digital analytics.</li>
-              <li>Personalised rehabilitation plans and clinical workflow orchestration.</li>
-            </ul>
-            <ul class="tags"><li>SaaS</li><li>Computer vision</li><li>Clinical workflows</li></ul>
-          </article>
-          <article class="initiative" id="rapha-psv">
-            <header class="plate">
-              <span class="plate__routes"><span class="chip chip--mocha"></span><span class="chip chip--gold"></span></span>
-              <h3 class="plate__title">Practitioner verification</h3>
-              <span class="plate__sub">Trust infrastructure for physiotherapy</span>
-            </header>
-            <p>A system that verifies physiotherapists' credentials and keeps monitoring them over time.</p>
-            <ul class="room__list">
-              <li>Automated primary-source verification pipelines.</li>
-              <li>Trust scoring and continuous monitoring.</li>
-            </ul>
-            <ul class="tags"><li>Data pipelines</li><li>Trust scoring</li><li>Monitoring</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section class="chapter field field--mocha experience" id="experience" aria-labelledby="h-exp">
-      <div class="wrap">
-        <h2 class="sign" id="h-exp" data-route="mocha"><span class="sign__dot" aria-hidden="true"></span><svg class="sign__ico" aria-hidden="true"><use href="#i-records"/></svg>Experience</h2>
-        <ol class="timeline">
-          <li class="stop">
-            <div class="stop__when"><time datetime="2025-05">May 2025</time> to present<span>Hyderabad, Telangana</span></div>
-            <div class="stop__what"><span class="stop__station" aria-hidden="true"></span>
-              <h3>Project Manager, Technology</h3>
-              <p class="stop__org">Rapha MedTech, founding core team</p>
-              <ul class="room__list">
-                <li>Lead an <span class="num">8</span>-member cross-functional team of electronics, hardware, machine learning and clinical specialists, taking medical concepts from idea to product.</li>
-                <li>Architect clinical workflow orchestration, personalised rehabilitation and a physiotherapist verification system with trust scoring and continuous monitoring.</li>
-                <li>Direct Myoflex bionic arm R&amp;D and the telemetry pipeline from patient-worn devices to cloud dashboards.</li>
-                <li>Led the engineering that <strong>won the national Boeing Build <span class="num">4.0</span> competition and <span class="num">₹10</span> Lakhs</strong>.</li>
-              </ul>
-              <ul class="tags"><li>Product leadership</li><li>AI architecture</li><li>Medical devices</li><li>Stakeholder management</li></ul>
-            </div>
-          </li>
-          <li class="stop">
-            <div class="stop__when"><time datetime="2026-04">Apr 2026</time><span>Remote</span></div>
-            <div class="stop__what"><span class="stop__station" aria-hidden="true"></span>
-              <h3>Data Analytics Job Simulation</h3>
-              <p class="stop__org">Deloitte Australia, via Forage</p>
-              <ul class="room__list">
-                <li>Modelled simulated client advisory data into forensic risk indices.</li>
-                <li>Built Tableau stories that break down operations across regional branches.</li>
-                <li>Cleaned and indexed transaction data in Excel and delivered executive summaries.</li>
-              </ul>
-              <ul class="tags"><li>Tableau</li><li>Data wrangling</li><li>Risk analysis</li></ul>
-            </div>
-          </li>
-          <li class="stop">
-            <div class="stop__when"><time datetime="2024-05">May</time> to <time datetime="2024-06">Jun 2024</time><span>Chennai, Tamil Nadu</span></div>
-            <div class="stop__what"><span class="stop__station" aria-hidden="true"></span>
-              <h3>Embedded Systems &amp; Applied AI Intern</h3>
-              <p class="stop__org">CodeBind Technologies</p>
-              <ul class="room__list">
-                <li>Prototyped IoT sensor hubs on low-latency ESP32 controllers.</li>
-                <li>Wrote edge analytics that mapped analogue telemetry streams to digital endpoints.</li>
-              </ul>
-              <ul class="tags"><li>ESP32</li><li>Edge AI</li><li>IoT</li></ul>
-            </div>
-          </li>
-          <li class="stop">
-            <div class="stop__when"><time datetime="2023-12">Dec 2023</time> to <time datetime="2024-01">Jan 2024</time><span>Ooty, Tamil Nadu</span></div>
-            <div class="stop__what"><span class="stop__station" aria-hidden="true"></span>
-              <h3>Clinical Observer &amp; Intern</h3>
-              <p class="stop__org">BS Hospital</p>
-              <ul class="room__list">
-                <li>Studied patient monitoring equipment and how diagnostic signals move through a ward.</li>
-                <li>Mapped where data enters acute clinical care, the groundwork for my later healthcare product work.</li>
-              </ul>
-              <ul class="tags"><li>Clinical signals</li><li>Instrumentation</li></ul>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- RESEARCH -->
-    <section class="chapter field field--deep research" id="research" aria-labelledby="h-research">
-      <div class="wrap">
-        <h2 class="sign" id="h-research" data-route="amber"><span class="sign__dot" aria-hidden="true"></span><svg class="sign__ico" aria-hidden="true"><use href="#i-flask"/></svg>Research</h2>
-        <article class="pub">
-          <div class="pub__mark">
-            <span class="pub__stamp" aria-hidden="true">Accepted</span>
-            <svg class="pub__sensor" viewBox="0 0 320 240" role="img" aria-label="Illustration: a flexible patch with interlocking comb electrodes, the layout of a capacitive strain sensor">
-              <rect x="30" y="40" width="260" height="150" rx="26" fill="none" stroke="#C8661F" stroke-width="4"/>
-              <rect x="40" y="50" width="240" height="130" rx="18" fill="rgba(200,102,31,0.12)"/>
-              <g fill="none" stroke="#E1C68E" stroke-width="6" stroke-linecap="round">
-                <path d="M62 66 V164"/><path d="M258 66 V164"/>
-                <path d="M62 78 H222"/><path d="M62 114 H222"/><path d="M62 150 H222"/>
-                <path d="M258 96 H98"/><path d="M258 132 H98"/>
-              </g>
-              <g stroke="#B8957A" stroke-width="5" stroke-linecap="round" fill="none">
-                <path d="M62 164 C62 196 40 204 22 214"/><path d="M258 164 C258 196 280 204 298 214"/>
-              </g>
-              <g fill="#B8957A"><circle cx="22" cy="214" r="7"/><circle cx="298" cy="214" r="7"/></g>
-            </svg>
-            <p class="pub__caption">Interdigitated electrodes on a flexible patch: the general layout of a capacitive strain sensor. Illustrative, not the published design.</p>
-          </div>
-          <div class="pub__text">
-            <h3 class="pub__title">Flexible capacitive sensing for ACL monitoring</h3>
-            <p class="pub__status"><span class="news-dot" aria-hidden="true"></span><span>Accepted: <em>IEEE Sensors Journal</em></span></p>
-            <p class="lede">A co-authored paper on a flexible, wearable capacitive sensor for monitoring strain in the anterior cruciate ligament.</p>
-            <p>The work brings together the two sides of my practice: electronics that live on the body, and the analytics that make their signals useful.</p>
-            <dl class="pub__meta">
-              <div><dt>Journal</dt><dd><em>IEEE Sensors Journal</em></dd></div>
-              <div><dt>Role</dt><dd>Co-author</dd></div>
-              <div><dt>Status</dt><dd>Accepted for publication</dd></div>
-              <div><dt>Title &amp; DOI</dt><dd>To follow on publication</dd></div>
-            </dl>
-          </div>
-        </article>
-
-        <article class="paper2">
-          <div class="paper2__text">
-            <h3 class="paper2__title">Flexible RF-based wearable sensor for ACL strain monitoring</h3>
-            <p class="pub__status pub__status--quiet"><span>Submitted, under review: <em>International Journal of Electronics</em></span></p>
-            <p>A textile-integrated radio-frequency sensor that detects small shifts in electromagnetic resonance linked to ligament tension, validated with vector network analysis: a low-cost route to continuous, non-invasive assessment and post-operative triage. Karunya Institute of Technology and Sciences.</p>
-          </div>
-          <figure class="paper2__fig">
-            <img src="img/research-paper.webp" width="668" height="524" alt="Diagram of the proposed wearable ACL monitoring system with a conductive textile antenna" loading="lazy" />
-          </figure>
-        </article>
-      </div>
-    </section>
-
-    <!-- TOOLKIT: invisible carousel #2 -->
-    <section class="chapter field field--gold toolkit" id="toolkit" aria-labelledby="h-toolkit">
-      <div class="wrap">
-        <h2 class="sign" id="h-toolkit" data-route="gold"><span class="sign__dot" aria-hidden="true"></span><svg class="sign__ico" aria-hidden="true"><use href="#i-cabinet"/></svg>Toolkit</h2>
-      </div>
-      <div class="shelf" id="shelf">
-        <ul class="shelf__track" id="shelfTrack">
-          <li class="cabinet">
-            <h3 class="cabinet__label">Analytics &amp; BI</h3>
-            <ul>
-              <li><b>Tableau</b> enterprise dashboards and KPI design</li>
-              <li><b>Power BI</b> interactive business reporting</li>
-              <li><b>Excel</b> pivot modelling, lookups, macro cleaning</li>
-              <li><b>Exploratory analysis</b> statistics and data triage</li>
-            </ul>
-          </li>
-          <li class="cabinet">
-            <h3 class="cabinet__label">Data &amp; programming</h3>
-            <ul>
-              <li><b>Python</b> Pandas, NumPy, scikit-learn, SciPy</li>
-              <li><b>SQL</b> MySQL and PostgreSQL design</li>
-              <li><b>MATLAB</b> signal and data analysis</li>
-              <li><b>ETL pipelines</b> modelling and log parsing</li>
-            </ul>
-          </li>
-          <li class="cabinet">
-            <h3 class="cabinet__label">AI &amp; machine learning</h3>
-            <ul>
-              <li><b>PyTorch</b> deep learning research</li>
-              <li><b>TensorFlow and Keras</b> transfer learning</li>
-              <li><b>Vision Transformers</b> medical imaging</li>
-              <li><b>LLM integration</b> Gemini, Groq, Ollama, OpenAI</li>
-            </ul>
-          </li>
-          <li class="cabinet">
-            <h3 class="cabinet__label">Product &amp; hardware</h3>
-            <ul>
-              <li><b>React and TypeScript</b> clinical interfaces</li>
-              <li><b>FastAPI and Streamlit</b> APIs and model apps</li>
-              <li><b>ESP32</b> sensors and serial telemetry</li>
-              <li><b>Git, Vercel, n8n</b> delivery and automation</li>
-            </ul>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="chapter contact" id="contact" aria-labelledby="h-contact">
-      <div class="wrap">
-        <h2 class="sign sign--end" id="h-contact" data-route="end"><span class="sign__dot" aria-hidden="true"></span><svg class="sign__ico" aria-hidden="true"><use href="#i-info"/></svg>Let's talk about what you're building.</h2>
-        <div class="contact__grid">
-          <div class="contact__left">
-            <p class="lede">A clinical data problem, a device that needs a team, or a product that needs a technical lead: I'd be glad to hear about it.</p>
-            <ul class="desk">
-              <li><a href="mailto:karthikeyan6912@gmail.com"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><span><b>Email</b>karthikeyan6912@gmail.com</span></a></li>
-              <li><a href="https://linkedin.com/in/vkarthikeyan-raphamedtech" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg><span><b>LinkedIn</b>vkarthikeyan-raphamedtech</span></a></li>
-              <li><a href="https://github.com/Captainnow" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span><b>GitHub</b>Captainnow</span></a></li>
-              <li><a href="tel:+916380038251"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span><b>Phone</b><span class="num">+91 63800 38251</span></span></a></li>
-            </ul>
-            <figure class="contact__photo">
-              <img src="img/tworks.webp" width="720" height="960" alt="V Karthikeyan standing outside the T-Works prototyping centre" loading="lazy" />
-              <figcaption><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>At T-Works. Working from Coimbatore, the Nilgiris, or remotely.</figcaption>
-            </figure>
-          </div>
-
-          <form class="form" id="contactForm" novalidate>
-            <h3 class="form__title">Write to me</h3>
-            <div class="field-row">
-              <label for="fName">Your name</label>
-              <input id="fName" name="name" type="text" autocomplete="name" required />
-              <p class="field-row__err" id="fName-err" hidden>Please add your name so I know who's writing.</p>
-            </div>
-            <div class="field-row">
-              <label for="fEmail">Email</label>
-              <input id="fEmail" name="email" type="email" autocomplete="email" required />
-              <p class="field-row__err" id="fEmail-err" hidden>That email doesn't look complete. Check for the @ and the domain.</p>
-            </div>
-            <div class="field-row">
-              <label for="fTopic">What it's about</label>
-              <input id="fTopic" name="topic" type="text" placeholder="A role, a project, a collaboration" />
-            </div>
-            <div class="field-row">
-              <label for="fMsg">Message</label>
-              <textarea id="fMsg" name="message" rows="5" required></textarea>
-              <p class="field-row__err" id="fMsg-err" hidden>Add a line or two about what you need.</p>
-            </div>
-            <button type="submit" class="btn btn--solid btn--full">Open in my email app <svg class="ico"><use href="#i-arrow"/></svg></button>
-            <p class="form__note" id="formNote" role="status">Sends through your own email app, addressed to karthikeyan6912@gmail.com.</p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="foot">
-    <div class="wrap foot__inner">
-      <p class="foot__end"><span class="foot__caps" aria-hidden="true"><span></span><span></span><span></span></span>End of the line. V Karthikeyan, <span class="num">2026</span>.</p>
-      <a href="#top" class="foot__top">Back to the directory <svg class="ico" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+<style>
+#reveal{height:420vh;background:var(--bg)}
+.lines{position:absolute;inset:0;z-index:3;display:grid;place-items:center;pointer-events:none;padding-inline:max(5vw,16px)}
+.lines h2{grid-area:1/1;font-size:clamp(48px,9vw,150px);text-align:center;opacity:0;will-change:transform,opacity;text-shadow:0 4px 40px rgba(0,0,0,.6)}
+#c2{position:absolute;inset:0;width:100%;height:100%;display:block}
+.wipe{position:absolute;inset:0;background:var(--red);z-index:4;will-change:transform,opacity;pointer-events:none}
+</style>
+<section id="reveal" class="pin" aria-label="Who I am">
+  <div class="stick">
+    <canvas id="c2" role="img" aria-label="Film: the camera circles from above Karthikeyan, standing on a crimson block, down to his face"></canvas>
+    <div class="lines" aria-hidden="true">
+      <h2 data-a=".06" data-b=".28">Trained in biomedical engineering.</h2>
+      <h2 data-a=".3" data-b=".52">Fluent in data.</h2>
+      <h2 data-a=".54" data-b=".74">Leading technology at Rapha MedTech.</h2>
     </div>
-  </footer>
+    <div class="wipe" id="wipe"></div>
+  </div>
+</section>
 
-  <script src="js/main.js" defer></script>
+<style>
+#about{background:var(--bg)}
+.ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,7vw,120px);align-items:center}
+.badge-stage{perspective:1100px;display:grid;place-items:center;padding-block:20px}
+.badge{position:relative;width:min(360px,100%);border-radius:20px;background:#f4efe8;color:#141414;padding:16px 16px 22px;box-shadow:0 50px 80px -40px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.4) inset;transform:rotateY(var(--ry,-14deg)) rotateX(var(--rx,6deg));transition:transform .5s var(--ease);will-change:transform}
+.badge::before{content:"";position:absolute;left:50%;top:-80px;width:26px;height:96px;translate:-50% 0;background:linear-gradient(90deg,var(--red-deep),var(--red),var(--red-deep));border-radius:4px;z-index:-1}
+.badge .slot{width:64px;height:8px;border-radius:8px;background:#d7d0c6;margin:0 auto 14px}
+.badge img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:#fff}
+.badge h3{font-size:34px;margin:16px 4px 4px}
+.badge p{font-size:15px;color:#4a4540;margin:0 4px}
+.badge .stripe{display:flex;justify-content:space-between;align-items:center;margin:16px 4px 0;padding-top:12px;border-top:1px solid #d7d0c6;font-size:14px;color:#4a4540}
+.badge .stripe i{width:18px;height:18px;background:var(--red);transform:rotate(45deg)}
+.sec-h{font-size:clamp(40px,5vw,76px);margin-bottom:26px}
+.lede{font-size:clamp(18px,1.5vw,21px);color:#d7cfc4;max-width:60ch}
+.ab .lede{margin-bottom:18px}
+.ab .lede+.lede{margin-bottom:40px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin:0}
+.facts div{padding:16px 0;border-top:1px solid var(--line)}
+.facts dt{font-size:14px;color:var(--mute);margin-bottom:4px}
+.facts dd{margin:0;font-weight:500;font-size:16px}
+.facts b{font-weight:700}
+@media(max-width:900px){.ab{grid-template-columns:minmax(0,1fr)}.badge-stage{padding-top:90px}}
+@media(max-width:520px){.facts{grid-template-columns:minmax(0,1fr)}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+  .rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+  @keyframes rise{from{opacity:0;translate:0 60px}}
+}}
+</style>
+<section id="about" class="band" aria-labelledby="about-h">
+  <div class="wrap ab">
+    <div class="badge-stage rise"><div class="badge" id="badge">
+      <div class="slot"></div>
+      <img src="img/portrait-blazer.jpg" alt="Portrait of V Karthikeyan in a navy blazer" width="400" height="400" loading="lazy">
+      <h3>V Karthikeyan</h3>
+      <p>Project Manager, Technology</p>
+      <div class="stripe"><span>Rapha MedTech, founding core team</span><i></i></div>
+    </div></div>
+    <div class="rise">
+      <h2 class="sec-h" id="about-h">I begin with the decision someone has to make.</h2>
+      <p class="lede">Trained as a biomedical engineer with a specialisation in data science at Karunya Institute of Technology and Sciences, I start every project with the decision a clinician, operator or executive faces. Then I design backwards: the data that informs it, the models that interpret it, and the devices and interfaces that put it in front of the right person.</p>
+      <p class="lede">At Rapha MedTech that discipline runs through everything I oversee, from the Myoflex bionic arm to the systems that verify and monitor physiotherapists.</p>
+      <dl class="facts">
+        <div><dt>Now</dt><dd>Project Manager, Technology at Rapha MedTech, founding core team</dd></div>
+        <div><dt>Recognition</dt><dd><b>National winner, Boeing Build 4.0.</b> ₹10 Lakhs, as Tech &amp; Analytics Lead for an AI prosthetic and rehabilitation ecosystem</dd></div>
+        <div><dt>Published</dt><dd>Co-author, IEEE Sensors Journal: flexible capacitive sensing for ACL monitoring (accepted)</dd></div>
+        <div><dt>Education</dt><dd>B.Tech Biomedical Engineering, Data Science specialisation, Karunya Institute</dd></div>
+        <div><dt>Credentials</dt><dd>8 professional certifications in analytics and technology, including Cisco Python Essentials 1 and 2</dd></div>
+        <div><dt>Based in</dt><dd>The Nilgiris, Tamil Nadu, India</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<style>
+#practice{background:var(--bg);padding-top:0}
+.pr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.pr>div{padding:32px clamp(16px,2.4vw,36px) 36px;border-right:1px solid var(--line);position:relative;transition:background .35s}
+.pr>div:last-child{border-right:0}
+.pr>div::before{content:"";position:absolute;left:0;top:-1px;height:2px;width:0;background:var(--red);transition:width .6s var(--ease)}
+.pr>div:hover{background:#0f1012}
+.pr>div:hover::before{width:100%}
+.pr h3{font-size:clamp(30px,3vw,44px);margin-bottom:26px}
+.pr h4{margin:0 0 6px;font-size:17px;font-weight:700}
+.pr p{font-size:15.5px;color:var(--mute)}
+.pr .it+.it{margin-top:22px}
+@media(max-width:900px){.pr{grid-template-columns:minmax(0,1fr)}.pr>div{border-right:0;border-bottom:1px solid var(--line);padding-inline:0}}
+</style>
+<section id="practice" class="band" aria-labelledby="pr-h">
+  <div class="wrap">
+    <h2 class="sec-h rise" id="pr-h">Three disciplines. One practice.</h2>
+    <div class="pr rise">
+      <div><h3>Data &amp; AI</h3>
+        <div class="it"><h4>Analytics and business intelligence</h4><p>Executive dashboards in Tableau, Power BI and Excel that put the right KPIs in front of decision makers, backed by forecasting and exploratory analysis.</p></div>
+        <div class="it"><h4>Applied machine learning</h4><p>Pipelines in PyTorch, TensorFlow and scikit-learn, from CNNs and Vision Transformers to LLM copilots, with class imbalance, validation and deployment handled.</p></div></div>
+      <div><h3>Biomedical &amp; devices</h3>
+        <div class="it"><h4>Medical imaging</h4><p>Retinal disease grading and skin lesion classification, plus real-time posture analytics for rehabilitation.</p></div>
+        <div class="it"><h4>Wearables and assistive technology</h4><p>Bionic prosthetics, flexible sensors and remote patient monitoring that turn physiological signals into information a clinician can act on.</p></div>
+        <div class="it"><h4>Embedded systems</h4><p>ESP32 builds and multi-sensor arrays with clean data paths from the device to the analytics layer.</p></div></div>
+      <div><h3>Leadership &amp; delivery</h3>
+        <div class="it"><h4>Cross-functional product leadership</h4><p>One team out of electronics, mechanical, software and clinical specialists: setting the roadmap, allocating resources, reporting to stakeholders, and keeping every discipline pointed at the same outcome.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#projects{background:var(--bg2)}
+#projects .stick{display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,3vh,36px);padding-top:64px}
+.wk-head{display:flex;justify-content:space-between;align-items:end;gap:16px 32px;flex-wrap:wrap;padding-inline:max(5vw,16px)}
+.wk-head h2{font-size:clamp(44px,6vw,92px)}
+.wk-head p{color:var(--mute);font-size:16px;max-width:38ch}
+.wk-ctrl{display:none;gap:8px}
+.wk-ctrl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.wk-ctrl button:hover{border-color:var(--ink)}
+.wk-ctrl svg{width:20px;height:20px}
+.track{display:flex;align-items:stretch;gap:clamp(16px,2vw,28px);padding-inline:max(5vw,16px);will-change:transform;width:max-content}
+.card{--rx:0deg;--ry:0deg;--mx:50%;--my:50%;position:relative;flex:none;width:clamp(340px,33vw,470px);display:flex;flex-direction:column;border-radius:18px;padding:16px 16px 20px;background:#141518;border:1px solid var(--line);overflow:hidden;transform:perspective(1000px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .45s var(--ease),border-color .3s;isolation:isolate}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(196,42,34,.2),transparent 60%);opacity:0;transition:opacity .3s}
+.card:hover,.card:focus-within{border-color:rgba(241,233,222,.35)}
+.card:hover::after,.card:focus-within::after{opacity:1}
+.card .flash{position:absolute;inset:-20%;z-index:4;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,244,230,.26) 50%,transparent 60%);translate:-110% 0}
+.card.lit .flash{animation:sweep .9s var(--ease) forwards}
+@keyframes sweep{to{translate:110% 0}}
+.shot{position:relative;display:block;aspect-ratio:16/8.4;border-radius:11px;overflow:hidden;background:#0b0c0e;margin-bottom:16px}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;filter:saturate(.75) brightness(.82);transform:scale(1.02);transition:filter .5s,transform .8s var(--ease)}
+.card:hover .shot img{filter:none;transform:scale(1.06)}
+.shot.contain{background:#fff}
+.shot.contain img{object-fit:contain;padding:6px}
+.card .body{padding:0 6px;display:flex;flex-direction:column;flex:1}
+.kind{font-size:14px;color:var(--mute);margin-bottom:4px}
+.card h3{font-size:clamp(28px,2.3vw,36px);margin-bottom:10px}
+.card .hl{font-weight:600;font-size:16px;line-height:1.4;margin-bottom:10px}
+.card ul.pts{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.card ul.pts li{font-size:14.5px;line-height:1.45;color:#cdc5ba;padding-left:16px;position:relative}
+.card ul.pts li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;background:var(--red);transform:rotate(45deg)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:14px 0 0}
+.tags li{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:16px}
+.links a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:600;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.links a:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.links a.pri{background:var(--red);border-color:var(--red);color:#fff}
+.links a.pri:hover{background:#fff;color:var(--bg);border-color:#fff}
+.links svg{width:14px;height:14px}
+.links span{font-size:14px;color:var(--mute);align-self:center}
+.card.end{background:var(--red);border-color:var(--red);justify-content:space-between;padding:26px;width:clamp(280px,24vw,340px)}
+.card.end h3{font-size:clamp(44px,4vw,60px)}
+.card.end p{color:#fbe9e5}
+.card.end .kind{color:#fbe9e5}
+.card.end a.arrow{width:72px;height:72px;border-radius:50%;background:var(--bg);color:var(--ink);display:grid;place-items:center;transition:transform .4s var(--ease)}
+.card.end a.arrow svg{width:26px;height:26px}
+.card.end:hover a.arrow{transform:rotate(-45deg)}
+#projects.flat{height:auto!important}
+#projects.flat .stick{position:static;height:auto;padding-block:96px 72px}
+#projects.flat .track{width:auto;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:none;transform:none!important}
+#projects.flat .track::-webkit-scrollbar{display:none}
+#projects.flat .card{width:min(86vw,440px);scroll-snap-align:center}
+#projects.flat .wk-ctrl{display:flex}
+</style>
+<section id="projects" class="pin" aria-labelledby="work-h">
+  <div class="stick">
+    <div class="wk-head">
+      <h2 id="work-h">Projects</h2>
+      <p>Selected work, most with its source on GitHub. Keep scrolling and the cards slide past.</p>
+      <div class="wk-ctrl"><button type="button" id="prev" aria-label="Previous project"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="next" aria-label="Next project"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+    <div class="track" id="track"></div>
+  </div>
+</section>
+
+<style>
+#rapha{background:var(--bg);position:relative;overflow:hidden}
+.ra-top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.ra-top .lede{color:var(--mute)}
+.prog{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,3fr);gap:24px 40px;padding:34px 0;border-top:1px solid var(--line);align-items:start}
+.prog:last-child{border-bottom:1px solid var(--line)}
+.prog h3{font-size:clamp(34px,4vw,60px);transition:color .3s}
+.prog:hover h3{color:var(--red-ink)}
+.prog .sub{font-size:15px;color:var(--mute);margin-top:8px}
+.prog p{color:#d7cfc4}
+.prog ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.prog ul li{font-size:15.5px;color:var(--mute);padding-left:16px;position:relative}
+.prog ul li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;background:var(--red);transform:rotate(45deg)}
+.award{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:8px 14px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;font-size:14px}
+.prog ul.tags{display:flex;flex-wrap:wrap;margin:0;justify-content:flex-end}
+.prog .tags li::before{display:none}
+.prog .tags li{padding:4px 10px}
+@media(max-width:900px){.ra-top{grid-template-columns:minmax(0,1fr)}.prog{grid-template-columns:minmax(0,1fr);gap:14px}.prog .tags{justify-content:flex-start}}
+</style>
+<section id="rapha" class="band" aria-labelledby="ra-h">
+  <div class="wrap">
+    <div class="ra-top rise">
+      <h2 class="sec-h" id="ra-h" style="margin:0">Rapha MedTech</h2>
+      <p class="lede">An early-stage healthcare company where I lead technology as part of the founding team. Three programmes I am responsible for.</p>
+    </div>
+    <div class="prog rise" id="rapha-myoflex">
+      <div><h3>Myoflex bionic arm</h3><div class="sub">Smart myoelectric prosthetic</div><span class="award">National winner, Boeing Build 4.0, ₹10 Lakhs</span></div>
+      <div><p>A low-cost, intelligent prosthetic limb, developed with electronics, mechanical, software and clinical specialists under one programme.</p><ul><li>Signal-processing classifiers that decode muscle movement intent.</li></ul></div>
+      <ul class="tags"><li>Bionics</li><li>Signal processing</li><li>R&amp;D leadership</li></ul>
+    </div>
+    <div class="prog rise" id="rapha-rehab">
+      <div><h3>Rehab platform</h3><div class="sub">Remote physiotherapy and recovery analytics</div></div>
+      <div><p>Virtual rehabilitation in which webcam-based joint tracking lets clinicians review recovery analytics and patient telemetry in real time.</p><ul><li>Clinical biomechanical targets translated into measurable digital analytics.</li><li>Personalised rehabilitation plans and clinical workflow orchestration.</li></ul></div>
+      <ul class="tags"><li>SaaS</li><li>Computer vision</li><li>Clinical workflows</li></ul>
+    </div>
+    <div class="prog rise">
+      <div><h3>Practitioner verification</h3><div class="sub">Trust infrastructure for physiotherapy</div></div>
+      <div><p>A system that verifies physiotherapists' credentials and keeps monitoring them over time.</p><ul><li>Automated primary-source verification pipelines.</li><li>Trust scoring and continuous monitoring.</li></ul></div>
+      <ul class="tags"><li>Data pipelines</li><li>Trust scoring</li><li>Monitoring</li></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+#experience{background:var(--bg2)}
+.job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:16px 48px;padding:34px 0;border-top:1px solid var(--line);position:relative}
+.job .when{font-weight:800;font-stretch:62%;font-size:clamp(24px,2.2vw,32px);line-height:1.05;letter-spacing:-.01em}
+.job .where{font-size:14px;color:var(--mute);margin-top:8px}
+.job h3{font-size:clamp(28px,2.6vw,40px)}
+.job .org{color:var(--red-ink);font-weight:600;margin:6px 0 14px}
+.job ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;max-width:70ch}
+.job ul li{color:#d7cfc4;padding-left:18px;position:relative;font-size:16px}
+.job ul li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;background:var(--red);transform:rotate(45deg)}
+.job ul.tags{margin-top:16px;display:flex;gap:6px}
+.job ul.tags li{padding:4px 10px;font-size:13px;color:var(--mute)}
+.job ul.tags li::before{display:none}
+.job.now::before{content:"";position:absolute;left:0;top:-1px;width:min(220px,40%);height:2px;background:var(--red)}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience" class="band" aria-labelledby="ex-h">
+  <div class="wrap">
+    <h2 class="sec-h rise" id="ex-h">Experience</h2>
+    <article class="job now rise"><div><div class="when">May 2025 to present</div><div class="where">Hyderabad, Telangana</div></div>
+      <div><h3>Project Manager, Technology</h3><div class="org">Rapha MedTech, founding core team</div>
+      <ul><li>Lead an 8-member cross-functional team of electronics, hardware, machine learning and clinical specialists, taking medical concepts from idea to product.</li><li>Architect clinical workflow orchestration, personalised rehabilitation and a physiotherapist verification system with trust scoring and continuous monitoring.</li><li>Direct Myoflex bionic arm R&amp;D and the telemetry pipeline from patient-worn devices to cloud dashboards.</li><li>Led the engineering that won the national Boeing Build 4.0 competition and ₹10 Lakhs.</li></ul>
+      <ul class="tags"><li>Product leadership</li><li>AI architecture</li><li>Medical devices</li><li>Stakeholder management</li></ul></div></article>
+    <article class="job rise"><div><div class="when">Apr 2026</div><div class="where">Remote</div></div>
+      <div><h3>Data Analytics Job Simulation</h3><div class="org">Deloitte Australia, via Forage</div>
+      <ul><li>Modelled simulated client advisory data into forensic risk indices.</li><li>Built Tableau stories that break down operations across regional branches.</li><li>Cleaned and indexed transaction data in Excel and delivered executive summaries.</li></ul>
+      <ul class="tags"><li>Tableau</li><li>Data wrangling</li><li>Risk analysis</li></ul></div></article>
+    <article class="job rise"><div><div class="when">May to Jun 2024</div><div class="where">Chennai, Tamil Nadu</div></div>
+      <div><h3>Embedded Systems &amp; Applied AI Intern</h3><div class="org">CodeBind Technologies</div>
+      <ul><li>Prototyped IoT sensor hubs on low-latency ESP32 controllers.</li><li>Wrote edge analytics that mapped analogue telemetry streams to digital endpoints.</li></ul>
+      <ul class="tags"><li>ESP32</li><li>Edge AI</li><li>IoT</li></ul></div></article>
+    <article class="job rise"><div><div class="when">Dec 2023 to Jan 2024</div><div class="where">Ooty, Tamil Nadu</div></div>
+      <div><h3>Clinical Observer &amp; Intern</h3><div class="org">BS Hospital</div>
+      <ul><li>Studied patient monitoring equipment and how diagnostic signals move through a ward.</li><li>Mapped where data enters acute clinical care, the groundwork for my later healthcare product work.</li></ul>
+      <ul class="tags"><li>Clinical signals</li><li>Instrumentation</li></ul></div></article>
+  </div>
+</section>
+
+<style>
+#research{background:var(--bg)}
+.rs{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(32px,5vw,72px);align-items:start}
+.paper{padding:30px 0;border-top:1px solid var(--line)}
+.paper:first-child{border-top:0;padding-top:0}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid var(--line);margin-bottom:14px}
+.status i{width:8px;height:8px;border-radius:50%;background:#4cc38a}
+.status.rev i{background:var(--glow)}
+.paper h3{font-size:clamp(28px,2.8vw,42px);margin-bottom:8px}
+.paper .venue{color:var(--red-ink);font-weight:600;margin-bottom:14px}
+.paper p{color:#d7cfc4}
+.paper dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px;margin:20px 0 0;font-size:15px}
+.paper dt{color:var(--mute)}
+.paper dd{margin:0}
+.fig-frame{position:sticky;top:96px;margin:0;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -40px rgba(0,0,0,.9)}
+.fig-frame img{display:block;width:100%;height:auto}
+.fig-frame figcaption{background:var(--bg2);color:var(--mute);font-size:14px;padding:12px 16px}
+@media(max-width:900px){.rs{grid-template-columns:minmax(0,1fr)}.fig-frame{position:relative;top:0}}
+</style>
+<section id="research" class="band" aria-labelledby="rs-h">
+  <div class="wrap">
+    <h2 class="sec-h rise" id="rs-h">Research</h2>
+    <div class="rs">
+      <div>
+        <article class="paper rise"><span class="status"><i></i>Accepted</span>
+          <h3>Flexible capacitive sensing for ACL monitoring</h3><div class="venue">IEEE Sensors Journal</div>
+          <p>A co-authored paper on a flexible, wearable capacitive sensor for monitoring strain in the anterior cruciate ligament. The work brings together both sides of my practice: electronics that live on the body, and the analytics that make their signals useful.</p>
+          <dl><dt>Role</dt><dd>Co-author</dd><dt>Status</dt><dd>Accepted for publication</dd><dt>Title and DOI</dt><dd>To follow on publication</dd></dl></article>
+        <article class="paper rise"><span class="status rev"><i></i>Under review</span>
+          <h3>Flexible RF-based wearable sensor for ACL strain monitoring</h3><div class="venue">International Journal of Electronics</div>
+          <p>A textile-integrated radio-frequency sensor that detects small shifts in electromagnetic resonance linked to ligament tension, validated with vector network analysis: a low-cost route to continuous, non-invasive assessment and post-operative triage. Karunya Institute of Technology and Sciences.</p></article>
+      </div>
+      <figure class="fig-frame rise"><img src="img/research-paper.webp" alt="Diagram of the proposed wearable ACL monitoring system with a conductive textile antenna" width="668" height="524" loading="lazy"><figcaption>Proposed wearable ACL monitoring system with a conductive textile antenna.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+#toolkit{background:var(--bg2)}
+.sk{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(32px,5vw,80px);align-items:center}
+.sk .lede{color:var(--mute);margin-bottom:30px}
+.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px}
+.groups h3{font-size:22px;margin-bottom:10px}
+.groups ul{list-style:none;margin:0;padding:0}
+.groups li{display:flex;flex-direction:column;padding:9px 0;border-top:1px solid var(--line);transition:padding .3s var(--ease)}
+.groups li:hover{padding-left:8px}
+.groups li b{font-weight:700;font-size:16px}
+.groups li span{font-size:14px;color:var(--mute)}
+.orbit{position:relative;height:clamp(420px,46vw,600px);touch-action:pan-y;cursor:grab;user-select:none}
+.orbit:active{cursor:grabbing}
+.orbit::before{content:"";position:absolute;left:50%;top:50%;width:70%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(closest-side,rgba(196,42,34,.2),transparent)}
+.cube-wrap{position:absolute;left:50%;top:50%;width:var(--cs);height:var(--cs);margin:calc(var(--cs)/-2) 0 0 calc(var(--cs)/-2);perspective:900px;z-index:50;--cs:clamp(100px,11vw,160px)}
+.cube{position:relative;width:100%;height:100%;transform-style:preserve-3d}
+.cube i{position:absolute;inset:0;border:1px solid rgba(255,190,180,.25)}
+.cube i:nth-child(1){background:linear-gradient(160deg,#d63a30,#a8221b);transform:translateZ(calc(var(--cs)/2))}
+.cube i:nth-child(2){background:linear-gradient(160deg,#8f1c16,#5f110d);transform:rotateY(180deg) translateZ(calc(var(--cs)/2))}
+.cube i:nth-child(3){background:linear-gradient(160deg,#b72a22,#861a14);transform:rotateY(90deg) translateZ(calc(var(--cs)/2))}
+.cube i:nth-child(4){background:linear-gradient(160deg,#9a2019,#6c1410);transform:rotateY(-90deg) translateZ(calc(var(--cs)/2))}
+.cube i:nth-child(5){background:linear-gradient(160deg,#e85a4d,#c42a22);transform:rotateX(90deg) translateZ(calc(var(--cs)/2))}
+.cube i:nth-child(6){background:#4a0d0a;transform:rotateX(-90deg) translateZ(calc(var(--cs)/2))}
+.tag{position:absolute;left:50%;top:50%;white-space:nowrap;font-weight:700;font-stretch:75%;font-size:clamp(14px,1.2vw,17px);padding:6px 12px;border-radius:999px;background:rgba(20,21,24,.88);border:1px solid var(--line);will-change:transform,opacity}
+.tag.hot{color:#fff;border-color:rgba(229,84,74,.6)}
+.pause{position:absolute;right:0;bottom:0;z-index:60;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px "Archivo",sans-serif;cursor:pointer}
+.pause:hover{border-color:var(--ink)}
+@media(max-width:900px){.sk{grid-template-columns:minmax(0,1fr)}.orbit{height:380px}}
+@media(max-width:520px){.groups{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="toolkit" class="band" aria-labelledby="tk-h">
+  <div class="wrap sk">
+    <div class="rise">
+      <h2 class="sec-h" id="tk-h">Toolkit</h2>
+      <p class="lede">What I reach for, from the analytics layer down to the sensor. Drag the orbit to spin it.</p>
+      <div class="groups">
+        <div><h3>Analytics &amp; BI</h3><ul><li><b>Tableau</b><span>Enterprise dashboards and KPI design</span></li><li><b>Power BI</b><span>Interactive business reporting</span></li><li><b>Excel</b><span>Pivot modelling, lookups, macro cleaning</span></li><li><b>Exploratory analysis</b><span>Statistics and data triage</span></li></ul></div>
+        <div><h3>Data &amp; programming</h3><ul><li><b>Python</b><span>Pandas, NumPy, scikit-learn, SciPy</span></li><li><b>SQL</b><span>MySQL and PostgreSQL design</span></li><li><b>MATLAB</b><span>Signal and data analysis</span></li><li><b>ETL pipelines</b><span>Modelling and log parsing</span></li></ul></div>
+        <div><h3>AI &amp; machine learning</h3><ul><li><b>PyTorch</b><span>Deep learning research</span></li><li><b>TensorFlow and Keras</b><span>Transfer learning</span></li><li><b>Vision Transformers</b><span>Medical imaging</span></li><li><b>LLM integration</b><span>Gemini, Groq, Ollama, OpenAI</span></li></ul></div>
+        <div><h3>Product &amp; hardware</h3><ul><li><b>React and TypeScript</b><span>Clinical interfaces</span></li><li><b>FastAPI and Streamlit</b><span>APIs and model apps</span></li><li><b>ESP32</b><span>Sensors and serial telemetry</span></li><li><b>Git, Vercel, n8n</b><span>Delivery and automation</span></li></ul></div>
+      </div>
+    </div>
+    <div class="orbit" id="orbit">
+      <div class="cube-wrap"><div class="cube" id="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--red-deep);position:relative;overflow:hidden}
+#contact::before{content:"";position:absolute;right:-12vw;top:-10vw;width:40vw;aspect-ratio:1;rotate:18deg;background:linear-gradient(160deg,#c42a22,#86190f);box-shadow:-30px 40px 80px rgba(0,0,0,.25);pointer-events:none}
+.ct{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);align-items:start}
+.ct h2{font-size:clamp(52px,7.4vw,124px);margin-bottom:24px}
+.ct .lede{color:#fbe7e2;margin-bottom:34px}
+.clist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin:0 0 40px}
+.clist div{padding:14px 0;border-top:1px solid rgba(255,235,230,.3)}
+.clist dt{font-size:14px;color:#f6cfc8}
+.clist dd{margin:2px 0 0;font-weight:700;font-size:17px;overflow-wrap:anywhere}
+.clist a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .3s}
+.clist a:hover{background-size:100% 1.5px}
+.photo{margin:0;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 40px 70px -30px rgba(0,0,0,.6)}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.photo figcaption{padding:12px 16px;font-size:14px;color:var(--mute);background:var(--bg)}
+form{display:grid;gap:14px;background:var(--bg);border-radius:18px;padding:clamp(20px,3vw,32px)}
+form h3{font-size:30px}
+.f{display:grid;gap:6px}
+.f label{font-size:15px;font-weight:600}
+.f input,.f textarea{font:16px/1.4 "Archivo",sans-serif;color:var(--ink);background:#141518;border:1px solid rgba(241,233,222,.25);border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+.f textarea{min-height:120px;resize:vertical}
+.f input:focus,.f textarea:focus{outline:2px solid var(--red-ink);outline-offset:1px;border-color:transparent}
+.f .err{display:none;font-size:14px;color:#ff8a80}
+.f.bad .err{display:block}
+.f.bad input,.f.bad textarea{border-color:#ff8a80}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fbtns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.fbtns button{font:600 16px "Archivo",sans-serif;cursor:pointer;color:var(--ink);background:transparent}
+.fbtns button.solid{color:var(--bg);background:var(--ink)}
+.note{font-size:14px;color:var(--mute)}
+.note[data-ok]{color:#9fe0bd}
+@media(max-width:900px){.ct{grid-template-columns:minmax(0,1fr)}.photo img{aspect-ratio:4/3;object-position:50% 30%}}
+@media(max-width:520px){.clist,.two{grid-template-columns:minmax(0,1fr)}}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:26px max(5vw,16px);font-size:14px;color:var(--mute);background:var(--bg)}
+footer a{text-underline-offset:3px}
+</style>
+<section id="contact" class="band" aria-labelledby="ct-h">
+  <div class="wrap ct">
+    <div>
+      <h2 id="ct-h">Let's talk about what you're building.</h2>
+      <p class="lede">A clinical data problem, a device that needs a team, or a product that needs a technical lead: I'd be glad to hear about it.</p>
+      <dl class="clist">
+        <div><dt>Email</dt><dd><a href="mailto:karthikeyan6912@gmail.com">karthikeyan6912@gmail.com</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+916380038251">+91 63800 38251</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/vkarthikeyan-raphamedtech" target="_blank" rel="noopener">vkarthikeyan-raphamedtech</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/Captainnow" target="_blank" rel="noopener">Captainnow</a></dd></div>
+      </dl>
+      <form id="mf" novalidate>
+        <h3>Write to me</h3>
+        <div class="two">
+          <div class="f"><label for="mf-name">Your name</label><input id="mf-name" name="name" autocomplete="name"><span class="err">Please add your name so I know who's writing.</span></div>
+          <div class="f"><label for="mf-email">Email</label><input id="mf-email" name="email" type="email" autocomplete="email"><span class="err">That email doesn't look complete. Check for the @ and the domain.</span></div>
+        </div>
+        <div class="f"><label for="mf-sub">What it's about</label><input id="mf-sub" name="subject"></div>
+        <div class="f"><label for="mf-msg">Message</label><textarea id="mf-msg" name="message"></textarea><span class="err">Add a line or two about what you need.</span></div>
+        <div class="fbtns"><button class="btn solid" type="submit">Open in my email app</button><button class="btn" type="button" id="mf-copy">Copy message</button></div>
+        <p class="note" id="mf-note" aria-live="polite">Sends through your own email app, addressed to karthikeyan6912@gmail.com.</p>
+      </form>
+    </div>
+    <figure class="photo rise"><img src="img/tworks.webp" alt="V Karthikeyan standing outside the T-Works prototyping centre" width="720" height="960" loading="lazy"><figcaption>At T-Works. Working from Coimbatore, the Nilgiris, or remotely.</figcaption></figure>
+  </div>
+</section>
+</main>
+<footer><span>End of the line. V Karthikeyan, 2026.</span><a href="#top">Back to top</a></footer>
+
+<script>
+{
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE = matchMedia('(pointer: fine)').matches;
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const ss = t => t * t * (3 - 2 * t);
+const $ = s => document.querySelector(s);
+
+/* ---------- projects ---------- */
+const P = [
+  {n:'Cortex Intel', k:'Healthcare intelligence platform', img:'cortex-intel', hl:'Tracks live FDA device recalls and predicts patient risk, built entirely on free public data and free-tier models.', pts:['Heart disease and diabetes models trained on 6,581 patient records from UCI and Kaggle.','Cortex Copilot gives plain-language clinical insight from Gemini 2.5, Groq and local Ollama models.'], t:['FastAPI','scikit-learn','LLM copilot'], l:[['Live platform','https://cortex-intel-healthcare-intelligenc.vercel.app/',1],['Source','https://github.com/Captainnow/Cortex-Intel-Healthcare-Intelligence']]},
+  {n:'MelascopeDx', k:'AI dermatology screening platform', img:'melascope', hl:'97% classification accuracy in supported clinical scenarios.', pts:['A full-stack clinician workspace in React, TypeScript and Python: patient records, image analysis and one-click PDF reports.','MelaBot explains each prediction while holding to strict no-diagnosis safety rules.'], t:['Computer vision','Full-stack','Healthcare'], l:[['Platform source','https://github.com/Captainnow/Melascope-DX-FULLSTACK-WEB-DEVELOPMENT',1],['Model research','https://github.com/Captainnow/Skin-lesion-classification']]},
+  {n:'Diabetic retinopathy screening', k:'Deep learning risk stratification', img:'dr-screening', hl:'Grades retinal fundus images across 5 severity stages, from no retinopathy to proliferative disease.', pts:['EfficientNetB0 transfer learning alongside a pretrained Vision Transformer, on images from EyePACS, APTOS 2019 and Messidor.','Class-weight balancing, stratified splits, augmentation and early stopping keep results honest on imbalanced data.'], t:['TensorFlow','Vision Transformers','Streamlit'], l:[['Source','https://github.com/Captainnow/Diabetic-retinopathy-screening',1]]},
+  {n:'Daikibo telemetry', k:'Industrial IoT analytics in Tableau', img:'telemetry', hl:'Machine telemetry from 4 factory complexes, distilled into operational KPIs.', pts:['Semi-structured JSON sensor feeds parsed and modelled for business intelligence.','Geographic anomalies in machine thresholds surfaced as predictive maintenance prompts.'], t:['Tableau','IoT analytics','Deloitte simulation'], l:[['Source','https://github.com/Captainnow/Deloitte-Job-Simulation-Dashboard',1]]},
+  {n:'Global tech layoffs', k:'Workforce analytics dashboard', img:'layoff-dashboard', contain:1, hl:'1,893 companies and 3,86,379 people laid off, brought into a single view.', pts:['KPI, time-series, industry and funding-stage analysis; consumer and retail were hit hardest at over 40K layoffs each.','Post-IPO and late-stage companies dominate the totals.'], t:['Excel','EDA','Dashboard design'], l:[['Source','https://github.com/Captainnow/data-analytics-layoffs-project',1]]},
+  {n:'Voice communication box', k:'Assistive device', img:'voice-box', contain:1, hl:'A voice-driven device that helps people with physical disabilities express needs and control their surroundings.', pts:['Hands-free communication through a voice assistant, cloud platform and ESP32 relay control.','Designed around inclusive, practical, everyday use.'], t:['Assistive tech','Voice UI','IoT'], l:[]}
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M8 7h9v9"/></svg>';
+const track = $('#track');
+track.innerHTML = P.map(p => {
+  const sc = 'shot' + (p.contain ? ' contain' : '');
+  const img = `<img src="img/${esc(p.img)}.webp" alt="" loading="lazy" decoding="async">`;
+  const shot = p.l.length ? `<a class="${sc}" href="${esc(p.l[0][1])}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img}</a>` : `<div class="${sc}">${img}</div>`;
+  const links = p.l.length ? p.l.map(([lab, href, pri]) => `<a${pri ? ' class="pri"' : ''} href="${esc(href)}" target="_blank" rel="noopener">${esc(lab)} ${arrow}</a>`).join('') : '<span>Hardware prototype, no public source</span>';
+  return `<article class="card" aria-label="${esc(p.n)}">${shot}<div class="body"><div class="kind">${esc(p.k)}</div><h3>${esc(p.n)}</h3><p class="hl">${esc(p.hl)}</p>
+  <ul class="pts">${p.pts.map(x => `<li>${esc(x)}</li>`).join('')}</ul><ul class="tags">${p.t.map(x => `<li>${esc(x)}</li>`).join('')}</ul><div class="links">${links}</div></div><i class="flash"></i></article>`;
+}).join('') + `<article class="card end"><div><div class="kind">More on GitHub</div><h3>Every repository</h3></div><p>Browse all public repositories, including notebooks, simulations and practice work.</p><a class="arrow" href="https://github.com/Captainnow?tab=repositories" target="_blank" rel="noopener" aria-label="All repositories on GitHub">${arrow}</a><i class="flash"></i></article>`;
+const cards = [...track.querySelectorAll('.card')];
+
+if (FINE && !RM) cards.forEach(c => {
+  c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    c.style.setProperty('--ry', ((x - .5) * 12).toFixed(2) + 'deg'); c.style.setProperty('--rx', ((.5 - y) * 10).toFixed(2) + 'deg');
+    c.style.setProperty('--mx', (x * 100).toFixed(1) + '%'); c.style.setProperty('--my', (y * 100).toFixed(1) + '%'); });
+  c.addEventListener('pointerleave', () => { c.style.setProperty('--ry', '0deg'); c.style.setProperty('--rx', '0deg'); });
+  c.addEventListener('pointerenter', () => { c.classList.remove('lit'); void c.offsetWidth; c.classList.add('lit'); });
+});
+
+/* ---------- frame sequences ---------- */
+const pad = n => String(n).padStart(3, '0');
+function seq(dir, count) { const a = new Array(count); a.loaded = 0; return a; }
+const F1 = seq('f1', 96), F2 = seq('f2', 94);
+function load(arr, dir, i, cb) { const im = new Image(); im.decoding = 'async'; im.onload = () => { arr[i] = im; arr.loaded++; cb && cb(); }; im.onerror = () => { arr.loaded++; cb && cb(); }; im.src = `${dir}/${pad(i + 1)}.webp`; }
+function nearest(arr, i) { if (arr[i]) return arr[i]; for (let d = 1; d < arr.length; d++) { if (arr[i - d]) return arr[i - d]; if (arr[i + d]) return arr[i + d]; } return null; }
+
+const ldn = $('#ldn'), loader = $('#loader');
+let done = false; const finish = () => { if (done) return; done = true; loader.classList.add('done'); dirty = true; };
+const total = F1.length + 12;
+const onProg = () => { const n = F1.loaded + Math.min(F2.loaded, 12); ldn.textContent = Math.round(n / total * 100); if (n >= total) { finish(); for (let i = 12; i < F2.length; i++) load(F2, 'f2', i); } };
+for (let i = 0; i < F1.length; i++) load(F1, 'f1', i, onProg);
+for (let i = 0; i < 12; i++) load(F2, 'f2', Math.round(i * (F2.length - 1) / 11), onProg);
+setTimeout(() => { if (!done) { finish(); for (let i = 0; i < F2.length; i++) if (!F2[i]) load(F2, 'f2', i); } }, 6000);
+
+/* ---------- canvases ---------- */
+const c1 = $('#c1'), c2 = $('#c2'), x1 = c1.getContext('2d'), x2 = c2.getContext('2d');
+function fit(c) { const d = Math.min(devicePixelRatio || 1, 2), w = Math.round(c.clientWidth * d), h = Math.round(c.clientHeight * d); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; return true; } return false; }
+function cover(ctx, img, W, H, fx, fy) { const s = Math.max(W / img.width, H / img.height), w = img.width * s, h = img.height * s; ctx.drawImage(img, (W - w) * fx, (H - h) * fy, w, h); }
+const resizeObs = new ResizeObserver(() => { fit(c1); fit(c2); last1 = last2 = -1; layoutWork(); dirty = true; });
+resizeObs.observe(c1); resizeObs.observe(c2);
+
+/* ---------- work track layout ---------- */
+const work = $('#projects'), wstick = work.querySelector('.stick');
+let wDist = 0, wide = false;
+function layoutWork() { wide = innerWidth > 900 && innerHeight >= 680; work.classList.toggle('flat', !wide); if (!wide) { work.style.height = ''; wDist = 0; return; } wDist = Math.max(0, track.scrollWidth - wstick.clientWidth); work.style.height = (wDist + innerHeight) + 'px'; }
+track.addEventListener('focusin', e => { if (!wide) return; const c = e.target.closest('.card'); if (!c) return; const x = clamp(c.offsetLeft - innerWidth * .05, 0, wDist); scrollTo({ top: work.offsetTop + x, behavior: 'instant' }); });
+const step = d => { const w = cards[0].getBoundingClientRect().width + 20; track.scrollBy({ left: d * w, behavior: RM ? 'auto' : 'smooth' }); };
+$('#prev').onclick = () => step(-1); $('#next').onclick = () => step(1);
+track.addEventListener('keydown', e => { if (wide) return; if (e.key === 'ArrowRight') { step(1); e.preventDefault(); } if (e.key === 'ArrowLeft') { step(-1); e.preventDefault(); } });
+
+/* ---------- orbit ---------- */
+const orbit = $('#orbit'), cube = $('#cube');
+const TAGS = ['Python','PyTorch','TensorFlow','Keras','scikit-learn','Pandas','Vision Transformers','Tableau','Power BI','Excel','SQL','PostgreSQL','MySQL','MATLAB','React','TypeScript','FastAPI','Streamlit','ESP32','Gemini','Ollama','Git','Vercel','n8n'];
+const HOT = new Set(['Python','PyTorch','Tableau','React']);
+const pts = TAGS.map((t, i) => { const y = 1 - i / (TAGS.length - 1) * 2, r = Math.sqrt(1 - y * y), th = i * 2.39996; const el = document.createElement('span'); el.className = 'tag' + (HOT.has(t) ? ' hot' : ''); el.textContent = t; el.setAttribute('aria-hidden', 'true'); orbit.appendChild(el); return { x: Math.cos(th) * r, y, z: Math.sin(th) * r, el }; });
+let ay = 0, ax = -.25, vy = RM ? 0 : .0035, paused = RM, inView = false, drag = null, tx = 0, ty = 0;
+const pb = document.createElement('button'); pb.type = 'button'; pb.className = 'pause'; pb.textContent = paused ? 'Play' : 'Pause'; orbit.parentElement.style.position = 'relative'; orbit.appendChild(pb); pb.setAttribute('aria-label', 'Pause or play the rotating stack');
+pb.onclick = e => { e.stopPropagation(); paused = !paused; pb.textContent = paused ? 'Play' : 'Pause'; };
+pb.addEventListener('pointerdown', e => e.stopPropagation());
+orbit.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY }; orbit.setPointerCapture(e.pointerId); });
+orbit.addEventListener('pointermove', e => { const r = orbit.getBoundingClientRect(); tx = (e.clientX - r.left) / r.width - .5; ty = (e.clientY - r.top) / r.height - .5;
+  if (drag) { ay += (e.clientX - drag.x) * .008; ax = clamp(ax - (e.clientY - drag.y) * .006, -1.2, 1.2); drag = { x: e.clientX, y: e.clientY }; } });
+orbit.addEventListener('pointerup', () => drag = null); orbit.addEventListener('pointercancel', () => drag = null);
+const orbitObs = new IntersectionObserver(es => es.forEach(e => inView = e.isIntersecting)); orbitObs.observe(orbit);
+let cubeT = 0;
+function drawOrbit() {
+  const W = orbit.clientWidth, H = orbit.clientHeight, R = Math.min(W, H) * .42;
+  if (!paused && !drag) ay += vy;
+  const ca = Math.cos(ay), sa = Math.sin(ay), cb = Math.cos(ax), sb = Math.sin(ax);
+  for (const p of pts) { const x = p.x * ca + p.z * sa, z1 = -p.x * sa + p.z * ca, y = p.y * cb - z1 * sb, z = p.y * sb + z1 * cb, k = (z + 1) / 2;
+    p.el.style.transform = `translate(-50%,-50%) translate3d(${(x * R * 1.15).toFixed(1)}px,${(y * R).toFixed(1)}px,0) scale(${(.72 + .4 * k).toFixed(3)})`;
+    p.el.style.opacity = (.28 + .72 * k).toFixed(2); p.el.style.zIndex = z > 0 ? 60 : 10; }
+  if (!paused) cubeT += RM ? 0 : .6;
+  cube.style.transform = `rotateX(${(-22 - ty * 20).toFixed(1)}deg) rotateY(${(cubeT + ay * 57.3 * .5 + tx * 30).toFixed(1)}deg)`;
+}
+
+/* ---------- badge tilt ---------- */
+const badge = $('#badge');
+if (FINE && !RM) { badge.parentElement.addEventListener('pointermove', e => { const r = badge.parentElement.getBoundingClientRect(); badge.style.setProperty('--ry', (((e.clientX - r.left) / r.width - .5) * 26).toFixed(1) + 'deg'); badge.style.setProperty('--rx', ((.5 - (e.clientY - r.top) / r.height) * 18).toFixed(1) + 'deg'); });
+  badge.parentElement.addEventListener('pointerleave', () => { badge.style.setProperty('--ry', '-14deg'); badge.style.setProperty('--rx', '6deg'); }); }
+
+/* ---------- contact form ---------- */
+const mf = $('#mf'), note = $('#mf-note'), TO = 'karthikeyan6912@gmail.com';
+const fv = id => document.getElementById(id).value.trim();
+function check() { let ok = true; const set = (id, bad) => { const el = document.getElementById(id); el.closest('.f').classList.toggle('bad', bad); el.setAttribute('aria-invalid', bad); if (bad && ok) { el.focus(); ok = false; } };
+  set('mf-name', !fv('mf-name')); set('mf-email', !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fv('mf-email'))); set('mf-msg', !fv('mf-msg')); return ok; }
+const compose = () => `${fv('mf-msg')}\n\n${fv('mf-name')}\n${fv('mf-email')}`;
+mf.addEventListener('submit', e => { e.preventDefault(); if (!check()) return;
+  const href = `mailto:${TO}?subject=${encodeURIComponent(fv('mf-sub') || 'Hello from your portfolio')}&body=${encodeURIComponent(compose())}`;
+  note.removeAttribute('data-ok'); note.textContent = `Opening your email app. If nothing opens, use Copy message and send it to ${TO}.`;
+  try { location.href = href; } catch (_) {} });
+$('#mf-copy').addEventListener('click', async () => { if (!check()) return; const text = `To: ${TO}\nSubject: ${fv('mf-sub') || 'Hello from your portfolio'}\n\n${compose()}`;
+  try { await navigator.clipboard.writeText(text); note.dataset.ok = ''; note.textContent = `Copied. Paste it into an email to ${TO}.`; } catch (_) { note.removeAttribute('data-ok'); note.textContent = `Copy was blocked here. Email ${TO} directly.`; } });
+mf.addEventListener('input', e => { const f = e.target.closest('.f'); if (f && f.classList.contains('bad')) { f.classList.remove('bad'); e.target.removeAttribute('aria-invalid'); } });
+
+/* ---------- scroll engine ---------- */
+const intro = $('#intro'), reveal = $('#reveal'), panel = $('#panel'), stage = $('#stage'), tint = $('#tint');
+const copy = $('#copy'), ringP = $('#ringP'), pnum = $('#pnum'), caps = [...document.querySelectorAll('#caps p')], ticks = [...document.querySelectorAll('.ticks b')];
+const CAP = [[0, .2], [.2, .4], [.4, .6], [.6, .8]];
+const wipe = $('#wipe'), bar = $('#bar'), lines = [...document.querySelectorAll('.lines h2')];
+let f1 = 0, f2 = 0, last1 = -1, last2 = -1, dirty = true, mx = 0, my = 0;
+addEventListener('scroll', () => dirty = true, { passive: true });
+if (FINE && !RM) addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; dirty = true; }, { passive: true });
+function prog(sec) { const r = sec.getBoundingClientRect(), d = r.height - innerHeight; return d > 0 ? clamp(-r.top / d) : (r.top < 0 ? 1 : 0); }
+const litSeen = new WeakSet();
+let pmx = 0, pmy = 0;
+
+function frame() {
+  const k = RM ? 1 : .18;
+  const p1 = prog(intro), p2 = prog(reveal);
+  /* intro film */
+  const t1 = clamp(p1 / .8) * (F1.length - 1);
+  f1 += (t1 - f1) * k; if (Math.abs(t1 - f1) < .01) f1 = t1;
+  const i1 = Math.round(f1);
+  if (i1 !== last1 && F1.loaded) { const im = nearest(F1, i1); if (im) { cover(x1, im, c1.width, c1.height, .5, .5); last1 = i1; } }
+  pmx += (mx - pmx) * .08; pmy += (my - pmy) * .08;
+  /* captions: one at a time, in their own space beside the film */
+  caps.forEach((c, i) => { const [a, b] = CAP[i], m = .035;
+    const inn = i === 0 ? 1 : clamp((p1 - a) / m), out = i === caps.length - 1 ? 1 : clamp((b - p1) / m), o = Math.min(inn, out);
+    c.style.opacity = o.toFixed(3); c.style.transform = `translateY(${((1 - o) * (p1 < (a + b) / 2 ? 18 : -18)).toFixed(1)}px)`;
+    ticks[i].style.transform = `scaleX(${clamp((p1 - a) / (b - a)).toFixed(3)})`; });
+  /* panel grows from its column to fill the screen, turning crimson */
+  const e = ss(clamp((p1 - .8) / .2));
+  const sr = stage.getBoundingClientRect(), pw = panel.offsetWidth, ph = panel.offsetHeight;
+  const cs = Math.max(innerWidth / pw, innerHeight / ph) * 1.04;
+  const dx = innerWidth / 2 - (sr.left + sr.width / 2), dy = innerHeight / 2 - (sr.top + sr.height / 2);
+  const rot = 1 - clamp(p1 / .7);
+  panel.style.transform = `translate(${(dx * e).toFixed(1)}px,${(dy * e).toFixed(1)}px) scale(${(1 + e * (cs - 1)).toFixed(4)}) rotateY(${(-10 * rot + pmx * 10 * (1 - e)).toFixed(2)}deg) rotateX(${(4 * rot - pmy * 8 * (1 - e)).toFixed(2)}deg)`;
+  panel.style.borderRadius = (18 * (1 - e)) + 'px';
+  tint.style.opacity = ss(clamp((e - .25) / .75)).toFixed(3);
+  copy.style.opacity = (1 - clamp((p1 - .8) / .08)).toFixed(3);
+  copy.style.visibility = p1 > .9 ? 'hidden' : 'visible';
+  ringP.style.strokeDashoffset = (106.8 * (1 - clamp(p1))).toFixed(2); pnum.textContent = Math.round(clamp(p1) * 100) + '%';
+
+  /* second film, no text over it */
+  if (p2 > 0 || p1 > .9) {
+    const t2 = clamp((p2 - .03) / .8) * (F2.length - 1);
+    f2 += (t2 - f2) * k; if (Math.abs(t2 - f2) < .01) f2 = t2;
+    const i2 = Math.round(f2);
+    if (i2 !== last2 && F2.loaded) { const im = nearest(F2, i2); if (im) { cover(x2, im, c2.width, c2.height, .5, .3); if (F2[i2]) last2 = i2; } }
+    const w = clamp(p2 / .09), ws = ss(w);
+    wipe.style.transform = `scale(${(1 - ws).toFixed(4)}) rotate(${(ws * 90).toFixed(2)}deg)`; wipe.style.opacity = (1 - clamp((w - .6) / .4)).toFixed(3);
+    for (const h of lines) { const a = +h.dataset.a, b = +h.dataset.b, m = .05;
+      const o = Math.min(clamp((p2 - a) / m), clamp((b - p2) / m)); h.style.opacity = o.toFixed(3); h.style.transform = `translateY(${((1 - o) * (p2 < (a + b) / 2 ? 40 : -40)).toFixed(1)}px)`; }
+  }
+
+  /* work track */
+  if (wide) { const pw2 = prog(work); track.style.transform = `translate3d(${(-pw2 * wDist).toFixed(1)}px,0,0)`; }
+  if (!RM) for (const c of cards) { if (litSeen.has(c)) continue; const r = c.getBoundingClientRect(); if (r.left < innerWidth * .78 && r.right > 0 && r.top < innerHeight && r.bottom > 0) { litSeen.add(c); c.classList.add('lit'); } }
+
+  /* page progress */
+  const max = document.documentElement.scrollHeight - innerHeight; bar.style.transform = `scaleX(${max > 0 ? (scrollY / max).toFixed(4) : 0})`;
+}
+function loop() {
+  if (dirty || (F1.loaded && last1 < 0) || Math.abs(pmx - mx) > .001) { dirty = false; frame(); }
+  const target1 = clamp(prog(intro) / .8) * (F1.length - 1); if (Math.abs(target1 - f1) > .01) dirty = true;
+  const target2 = clamp((prog(reveal) - .03) / .8) * (F2.length - 1); if (Math.abs(target2 - f2) > .01) dirty = true;
+  if (inView) drawOrbit();
+  requestAnimationFrame(loop);
+}
+fit(c1); fit(c2); layoutWork(); drawOrbit();
+addEventListener('load', () => { layoutWork(); dirty = true; });
+requestAnimationFrame(loop);
+}
+</script>
 </body>
 </html>
